@@ -1,6 +1,6 @@
 # Travel Log
 
-A personal project to document places I've visited, photographs I've taken, and notes collected along the way.
+A personal project to document places I've visited, photographs I have taken, and notes collected along the way.
 
 ## About
 

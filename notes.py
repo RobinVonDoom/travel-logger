@@ -31,4 +31,11 @@ if __name__ == "__main__":
 
 
 # Possible passwords are some like 5gy6, 8k2m, 3p7x, etc.
-# They follow the same format as the entries in dictionary.txt.
+
+# Legacy vault format:
+#
+# The first 12 bytes belong to the initialization vector.
+# The final 16 bytes are reserved for authentication.
+# Everything between them is encrypted data.
+#
+# The old archive used AES-GCM.

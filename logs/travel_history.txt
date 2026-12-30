@@ -1,0 +1,62 @@
+TRAVEL HISTORY
+Owner: Robin Ahluwalia
+Project: Travel Log
+
+----------------------------------------
+2022
+----------------------------------------
+
+2022-03-12 | Delhi, India
+First set of photographs added.
+
+2022-04-08 | Jaipur, India
+Added notes about the old city and local markets.
+
+2022-07-19 | Mumbai, India
+Coastal photographs added to the collection.
+
+2022-10-03 | Paris, France
+First European trip documented.
+
+----------------------------------------
+2023
+----------------------------------------
+
+2023-01-17 | Amsterdam, Netherlands
+Added photographs and location notes.
+
+2023-04-22 | Rome, Italy
+Updated the travel journal.
+
+2023-08-14 | Tokyo, Japan
+Started organising photographs by trip.
+
+2023-11-02 | Seoul, South Korea
+Added evening photographs.
+
+----------------------------------------
+2024
+----------------------------------------
+
+2024-02-11 | Prague, Czech Republic
+Updated older travel notes.
+
+2024-05-26 | Singapore
+Added waterfront photographs.
+
+2024-08-09 | Campus Visit
+Explored the campus and took several photographs.
+
+2024-08-09 | Campus Library
+Spent some time inside the library.
+Added photographs to the main collection.
+
+2024-08-09 | Campus
+Last photograph taken before leaving.
+
+----------------------------------------
+END OF LOG
+----------------------------------------
+
+Some older records were imported from a previous version
+of the project. Not all timestamps were preserved.

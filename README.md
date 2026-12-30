@@ -14,11 +14,9 @@ Currently documenting:
 
 ## Contact
 
-For suggestions, collaborations, or anything related to this project:
+For suggestions, collaborations, or anything related to this project, you can find me on X:
 
-**Email:** robin.ahluwalia@example.com
-
-You can also find me on X: [@RobinVonDoom](https://x.com/RobinVonDoom)
+**[@RobinVonDoom](https://x.com/RobinVonDoom)**
 
 ## Notes
 

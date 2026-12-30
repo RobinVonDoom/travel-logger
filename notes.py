@@ -1,6 +1,5 @@
-import hashlib
-from pathlib import Path
 
+import hashlib
 
 TARGET_HASH = (
     "88ec1f7738875fc4386211e7a29fd9ff"
@@ -12,21 +11,8 @@ def calculate_hash(value):
     return hashlib.sha256(value.encode()).hexdigest()
 
 
-def find_matching_entry(filename):
-    dictionary_path = Path(__file__).parent / filename
-
-    if not dictionary_path.exists():
-        print("Required file not found.")
-        return None
-
-    with dictionary_path.open("r", encoding="utf-8") as file:
-        entries = [line.strip() for line in file if line.strip()]
-
-    for entry in entries:
-        if calculate_hash(entry) == TARGET_HASH:
-            return entry
-
-    return None
+def check_candidate(candidate):
+    return calculate_hash(candidate) == TARGET_HASH
 
 
 def derive_key(seed):
@@ -35,15 +21,13 @@ def derive_key(seed):
 
 
 if __name__ == "__main__":
-    print("Checking archived notes...")
-    result = find_matching_entry("dictionary.txt")
+    candidate = input("Enter a candidate: ").strip()
 
-    if result:
-        print("Matching entry found.")
-        print("Derived key:")
-        print(derive_key(result))
+    if check_candidate(candidate):
+        print("Matching entry found!")
+        print("Derived key:", derive_key(candidate))
     else:
-        print("No matching entry found.")
+        print("No match. Try another candidate.")
 
 
 # Possible passwords are some like 5gy6, 8k2m, 3p7x, etc.
